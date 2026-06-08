@@ -7,7 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
  
 const S: Record<string, React.CSSProperties> = {
   section: {
-    background: "linear-gradient(180deg, #FAF8F5 0%, #F5F1EB 100%)",
+    backgroundColor: "#FAF8F5",
     padding: "100px 24px 120px",
     position: "relative",
     overflow: "hidden",

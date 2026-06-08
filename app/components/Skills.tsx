@@ -5,12 +5,13 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 const skills = [
-  { name: "HTML / CSS",             level: 95, category: "Frontend" },
   { name: "JavaScript / TypeScript",level: 90, category: "Frontend" },
   { name: "React & Next.js",        level: 88, category: "Frontend" },
   { name: "Node.js & Express",      level: 80, category: "Backend"  },
   { name: "Three.js & WebGL",       level: 72, category: "Creative" },
   { name: "PostgreSQL / MongoDB",   level: 75, category: "Backend"  },
+  { name: "Squarespace & Wix",      level: 95, category: "CMS" },
+  { name: "Figma",                  level: 90, category: "Design"   },
   { name: "Git & CI/CD",            level: 85, category: "Tooling"  },
   { name: "UI/UX Design",           level: 78, category: "Design"   },
 ];
